@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
     build: {
         lib: {
-            entry: "src/my-element.ts",
+            entry: "src/manifests.ts",
             formats: ["es"],
         },
         outDir: "../Umbraco.16/App_Plugins/client",

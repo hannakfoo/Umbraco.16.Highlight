@@ -1,18 +1,12 @@
 {
-  "$schema": "../../umbraco-package-schema.json",
-  "name": "My Dashboard",
-  "version": "0.1.0",
+  "name": "My Tiptap Extension Package",
+  "version": "1.0.0",
   "extensions": [
     {
-      "type": "dashboard",
-      "alias": "My.Dashboard.MyExtension",
-      "name": "My Dashboard",
-      "element": "/App_Plugins/client/client.js",
-      "elementName": "my-element",
-      "meta": {
-        "label": "My Dashboard",
-        "pathname": "my-dashboard"
-      }
+      "type": "bundle",
+      "alias": "My.TiptapExtensions.Bundle",
+      "name": "My Tiptap Extensions Bundle",
+      "js": "/App_Plugins/client/client.js"
     }
   ]
 }

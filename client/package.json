@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tiptap/extension-highlight": "^2.26.1",
     "lit": "^3.3.1"
   },
   "devDependencies": {
